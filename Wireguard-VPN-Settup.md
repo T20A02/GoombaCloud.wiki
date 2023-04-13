@@ -1,4 +1,4 @@
-## WireGuard for remote RDP
+## WireGuard for remote RDP/Port Forwarding
 
 [Client Config](https://github.com/T20A02/GoombaCloud/blob/main/wireguardClient.conf)
 ```
