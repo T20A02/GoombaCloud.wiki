@@ -1,6 +1,6 @@
 ## WireGuard for remote RDP
 
-[Client Config](https://github.com/T20A02/GoombaCloud/blob/main/WireguardClientconf)
+[Client Config](https://github.com/T20A02/GoombaCloud/blob/main/wireguardClientconf)
 ```
 [Interface]
 PrivateKey = 
