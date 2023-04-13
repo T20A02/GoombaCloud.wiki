@@ -1,6 +1,6 @@
 ## WireGuard for remote RDP
 
-Client Config: [Client Config](https://github.com/T20A02/GoombaCloud/blob/main/WireguardClient.conf)
+[Client Config](https://github.com/T20A02/GoombaCloud/blob/main/WireguardClientconf)
 ```
 [Interface]
 PrivateKey = 
@@ -14,7 +14,7 @@ PersistentKeepalive = 21
 ```
 Notes: The Routing Lines in this file, are configured to route RDP traffic on 3389 to the MGMT system at 172.16.200.11. Also change the port used if not default
 
-Server Config: [Server Config](https://github.com/T20A02/GoombaCloud/blob/main/WireguardServer.conf)
+[Server Config](https://github.com/T20A02/GoombaCloud/blob/main/WireguardServer.conf)
 ```
 [Interface]
 PrivateKey = 
