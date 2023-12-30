@@ -1,4 +1,6 @@
-In TrueNAS or FreeNAS, modifying NFS share settings directly via the command line interface (CLI) can be done using the zfs command, as the underlying file system is ZFS. You can adjust the sync property of the ZFS dataset associated with the NFS share to make it asynchronous.
+## NFS Configuration for Proxmox
+
+When Using Truenas as a disk source for proxmox VM's I ran into issues with the write speed of the disks stored on the NFS share, mounted on the Truenas Scale server. The issue seemed to be related to the file syncing properties of ZFS, and was allowing strong read speeds, but abysmal write speeds, as it was attempting to write sync all of the data being written from the VM OS. 
 
 **Note: For some instances, such as using TrueNAS Scale, I had to call the zfs command with the full path ```/usr/sbin/zfs```**
 
