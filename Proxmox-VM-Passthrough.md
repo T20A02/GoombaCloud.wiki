@@ -2,11 +2,13 @@
 
 This is a quick outline of the configuration changes that must be made to allow PCIe pass through for VM's for proxmox out-of-box.
 
-1) Enable IOMMU features by editing the default grub file, by adding the following to the "GRUB_CMDLINE_LINUX_DEFAULT" options
+1) Enable IOMMU features by editing the default grub file, by adding the following to the "GRUB_CMDLINE_LINUX_DEFAULT" options in ```/etc/default/grub```  
+
+**Note: On newer systems, your install may be using "proxmox-boot-tool". If your is then the following must be appended to ```/etc/kernel/cmdline```**
 
 ```intel_iommu=on``` or for AMD ```amd_iommu=on```
 
-Then run ```update-grub``` to push this file change to the grub boot loader
+Then run ```update-grub``` if using grub or ```proxmox-boot-tool refresh``` to push this file change to the grub boot loader
 
 **Note: The config file on this install, of PVE 8.0 had a ```'``` at the beginning that was causing the ```update-grub``` command to fail.**
 
